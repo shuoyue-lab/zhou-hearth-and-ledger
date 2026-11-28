@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The Alvarez family at home in the evening: father, mother, child and their cat in front of the house">
+  <rect x="0" y="0" width="1200" height="260" fill="#f3e2c7"/>
+  <circle cx="130" cy="52" r="26" fill="#f2b544" opacity="0.75"/>
+  <path d="M60 58 q7 -8 14 0 M82 50 q7 -8 14 0" stroke="#6f6355" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <rect x="0" y="238" width="1200" height="22" fill="#dcc9a3"/>
+  <g>
+    <rect x="872" y="96" width="248" height="144" rx="6" fill="#fffdf7"/>
+    <polygon points="852,100 996,34 1140,100" fill="#2f5d4a"/>
+    <rect x="1052" y="52" width="20" height="34" fill="#6d5849"/>
+    <rect x="968" y="168" width="52" height="72" rx="4" fill="#b4552d"/>
+    <circle cx="1008" cy="204" r="4" fill="#f6efe3"/>
+    <rect x="898" y="126" width="40" height="40" rx="3" fill="#f2b544"/>
+    <path d="M918 126 v40 M898 146 h40" stroke="#fffdf7" stroke-width="4"/>
+    <rect x="1054" y="126" width="40" height="40" rx="3" fill="#f2b544"/>
+    <path d="M1074 126 v40 M1054 146 h40" stroke="#fffdf7" stroke-width="4"/>
+  </g>
+  <g>
+    <rect x="196" y="168" width="13" height="72" rx="5" fill="#6d5849"/>
+    <circle cx="176" cy="140" r="34" fill="#2e7d5b"/>
+    <circle cx="222" cy="128" r="28" fill="#2e7d5b"/>
+    <circle cx="202" cy="106" r="24" fill="#35795c"/>
+  </g>
+  <g stroke-linecap="round">
+    <circle cx="352" cy="120" r="18" fill="#2f5d4a"/>
+    <rect x="329" y="138" width="46" height="74" rx="12" fill="#2f5d4a"/>
+    <rect x="333" y="210" width="15" height="30" rx="5" fill="#37455a"/>
+    <rect x="356" y="210" width="15" height="30" rx="5" fill="#37455a"/>
+    <path d="M372 156 L398 182" stroke="#2f5d4a" stroke-width="11"/>
+    <circle cx="452" cy="124" r="17" fill="#b4552d"/>
+    <path d="M435 122 a17 17 0 0 1 34 0 l0 10 -34 0 Z" fill="#8a3f20"/>
+    <polygon points="438,142 466,142 480,214 424,214" fill="#b4552d"/>
+    <rect x="438" y="212" width="12" height="28" rx="5" fill="#8a3f20"/>
+    <rect x="456" y="212" width="12" height="28" rx="5" fill="#8a3f20"/>
+    <path d="M440 156 L416 182" stroke="#b4552d" stroke-width="10"/>
+    <circle cx="408" cy="164" r="12" fill="#2e7d5b"/>
+    <rect x="395" y="176" width="27" height="42" rx="9" fill="#2e7d5b"/>
+    <rect x="398" y="216" width="10" height="24" rx="4" fill="#245c43"/>
+    <rect x="411" y="216" width="10" height="24" rx="4" fill="#245c43"/>
+  </g>
+  <g fill="#2c2620">
+    <ellipse cx="540" cy="222" rx="24" ry="15"/>
+    <circle cx="518" cy="206" r="12"/>
+    <polygon points="508,200 510,188 518,196"/>
+    <polygon points="520,196 528,188 529,201"/>
+    <path d="M562 226 q26 -4 20 -24" stroke="#2c2620" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <g fill="#b4552d" opacity="0.55">
+    <ellipse cx="300" cy="246" rx="34" ry="4"/>
+    <ellipse cx="640" cy="248" rx="46" ry="4"/>
+    <ellipse cx="90" cy="244" rx="26" ry="3"/>
+  </g>
+</svg>
